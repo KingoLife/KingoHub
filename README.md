@@ -1,9 +1,9 @@
 <p align="center"><img src="pictures/icon-kingohub.png" width="112" alt="KingoHub"></p>
 <h1 align="center">KingoHub</h1>
-<p align="center">Five small, free apps for Windows, in one file.<br>Pick the ones you want, open them from one place, update them with one press.</p>
-<p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">Download KingoHub for Windows</a></b><br>about 58 MB, English and Turkish</p>
+<p align="center">Six small, free apps for Windows, in one file.<br>Pick the ones you want, open them from one place, update them with one press.</p>
+<p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">Download KingoHub for Windows</a></b><br>about 59 MB, English and Turkish</p>
 <p align="center"><a href="README.tr.md">Türkçe</a></p>
-<p align="center"><img src="pictures/kingohub-en.png" width="640" alt="The KingoHub window with its five apps"></p>
+<p align="center"><img src="pictures/kingohub-en.png" width="640" alt="The KingoHub window with its six apps"></p>
 
 ## What is inside
 
@@ -14,6 +14,7 @@
 | <img src="pictures/icon-kingograb.png" width="40" alt=""> | [**KingoGrab**](#kingograb) | Saves videos and music from a link, without ads |
 | <img src="pictures/icon-kingoconvert.png" width="40" alt=""> | [**KingoConvert**](#kingoconvert) | Turns videos, music and pictures into other formats |
 | <img src="pictures/icon-kingocut.png" width="40" alt=""> | [**KingoCut**](#kingocut) | Cuts videos and sound, and makes GIFs |
+| <img src="pictures/icon-kingobar.png" width="40" alt=""> | [**KingoBar**](#kingobar) | Music, weather, Claude and more on your taskbar |
 
 **KingoHub itself** opens with **Ctrl+Alt+K** from anywhere; then press an app's number. You can add your own programs to the list too.
 
@@ -23,7 +24,7 @@
 2. Windows may warn, because the file isn't signed. Press *More info*, then *Run anyway*.
 3. Tick the apps you want and press *install*.
 
-It needs 64-bit Windows 11, or Windows 10 from 2020 or later; KingoDesk is made for Windows 11. No administrator and no account are needed.
+It needs 64-bit Windows 11, or Windows 10 from 2020 or later; KingoDesk and KingoBar are made for Windows 11. No administrator and no account are needed.
 
 KingoGrab, KingoConvert and KingoCut use free helper programs such as ffmpeg. If one is missing, the app offers to get it.
 
@@ -58,6 +59,12 @@ Drop files on it, pick a format, done. It also makes files smaller, down to a si
 Open a video, mark what stays, save. Take out the middle, join clips, find silent places, make it tall for a phone or turn it into a GIF. A quick cut takes a moment and loses nothing. This too happens on your PC.
 
 <img src="pictures/kingocut.png" width="820" alt="KingoCut with a film and its timeline">
+
+### KingoBar
+
+Small live pieces on the empty places of your taskbar: the song that is playing, a timer, how busy your PC is, network speed, the weather, and what Claude Code is doing. Turn on what you want, drag it where you like, and pick one of 21 themes. The taskbar itself is not changed. Only the weather goes online, and only if you turn it on.
+
+<img src="pictures/kingobar.png" width="820" alt="KingoBar's song, Claude, timer and processor pieces in eight themes">
 
 ## Questions
 

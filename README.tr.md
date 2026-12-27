@@ -1,9 +1,9 @@
 <p align="center"><img src="pictures/icon-kingohub.png" width="112" alt="KingoHub"></p>
 <h1 align="center">KingoHub</h1>
-<p align="center">Windows için beş küçük, ücretsiz uygulama, tek dosyada.<br>İstediklerini seç, hepsini tek yerden aç, tek tuşla güncelle.</p>
-<p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">KingoHub’ı indir (Windows)</a></b><br>yaklaşık 58 MB, Türkçe ve İngilizce</p>
+<p align="center">Windows için altı küçük, ücretsiz uygulama, tek dosyada.<br>İstediklerini seç, hepsini tek yerden aç, tek tuşla güncelle.</p>
+<p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">KingoHub’ı indir (Windows)</a></b><br>yaklaşık 59 MB, Türkçe ve İngilizce</p>
 <p align="center"><a href="README.md">English</a></p>
-<p align="center"><img src="pictures/kingohub-tr.png" width="640" alt="Beş uygulamasıyla KingoHub penceresi"></p>
+<p align="center"><img src="pictures/kingohub-tr.png" width="640" alt="Altı uygulamasıyla KingoHub penceresi"></p>
 
 ## İçinde ne var
 
@@ -14,6 +14,7 @@
 | <img src="pictures/icon-kingograb.png" width="40" alt=""> | [**KingoGrab**](#kingograb) | Bağlantıdan video ve müzik indirir, reklamsız |
 | <img src="pictures/icon-kingoconvert.png" width="40" alt=""> | [**KingoConvert**](#kingoconvert) | Video, müzik ve resimleri başka biçimlere çevirir |
 | <img src="pictures/icon-kingocut.png" width="40" alt=""> | [**KingoCut**](#kingocut) | Video ve ses keser, GIF yapar |
+| <img src="pictures/icon-kingobar.png" width="40" alt=""> | [**KingoBar**](#kingobar) | Görev çubuğunda müzik, hava durumu, Claude ve dahası |
 
 **KingoHub** her yerden **Ctrl+Alt+K** ile açılır; sonra uygulamanın numarasına bas. Listeye kendi programlarını da ekleyebilirsin.
 
@@ -23,7 +24,7 @@
 2. Dosya imzalı olmadığı için Windows uyarabilir. *Ek bilgi*’ye, sonra *Yine de çalıştır*’a bas.
 3. İstediğin uygulamaları işaretle ve *kur* düğmesine bas.
 
-64 bit Windows 11 ya da 2020 ve sonrası Windows 10 ister; KingoDesk, Windows 11 için yapıldı. Yönetici izni de hesap da gerekmez.
+64 bit Windows 11 ya da 2020 ve sonrası Windows 10 ister; KingoDesk ve KingoBar, Windows 11 için yapıldı. Yönetici izni de hesap da gerekmez.
 
 KingoGrab, KingoConvert ve KingoCut, ffmpeg gibi ücretsiz yardımcı programlar kullanır. Eksik olan varsa uygulama onu kurmayı önerir.
 
@@ -58,6 +59,12 @@ Dosyaları üstüne bırak, biçimi seç, bitti. Dosyaları küçültür de; ör
 Videoyu aç, kalacak yeri işaretle, kaydet. Ortasını çıkar, klipleri birleştir, sessiz yerleri bul, telefona göre dik yap ya da GIF’e çevir. Hızlı kesim bir an sürer ve hiçbir şey kaybettirmez. Bu da bilgisayarında olur.
 
 <img src="pictures/kingocut.png" width="820" alt="Bir film ve zaman çizgisiyle KingoCut">
+
+### KingoBar
+
+Görev çubuğunun boş yerlerinde küçük canlı parçalar: çalan şarkı, zamanlayıcı, bilgisayarının ne kadar yoğun olduğu, ağ hızı, hava durumu ve Claude Code’un ne yaptığı. İstediğini aç, istediğin yere sürükle, 21 temadan birini seç. Görev çubuğunun kendisi değişmez. Yalnızca hava durumu internete çıkar, o da sen açarsan.
+
+<img src="pictures/kingobar.png" width="820" alt="KingoBar’ın şarkı, Claude, zamanlayıcı ve işlemci parçaları sekiz temada">
 
 ## Sorular
 
