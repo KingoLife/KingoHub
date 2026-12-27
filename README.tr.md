@@ -1,0 +1,74 @@
+<p align="center"><img src="pictures/icon-kingohub.png" width="112" alt="KingoHub"></p>
+<h1 align="center">KingoHub</h1>
+<p align="center">Windows için beş küçük, ücretsiz uygulama, tek dosyada.<br>İstediklerini seç, hepsini tek yerden aç, tek tuşla güncelle.</p>
+<p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">KingoHub’ı indir (Windows)</a></b><br>yaklaşık 58 MB, Türkçe ve İngilizce</p>
+<p align="center"><a href="README.md">English</a></p>
+<p align="center"><img src="pictures/kingohub-tr.png" width="640" alt="Beş uygulamasıyla KingoHub penceresi"></p>
+
+## İçinde ne var
+
+| | Uygulama | Ne yapar |
+| --- | --- | --- |
+| <img src="pictures/icon-kingodesk.png" width="40" alt=""> | [**KingoDesk**](#kingodesk) | Harflerle çizilen canlı duvar kâğıtları |
+| <img src="pictures/icon-kingomusic.png" width="40" alt=""> | [**KingoMusic**](#kingomusic) | Bilgisayarındaki müzikleri tam kalitede çalar |
+| <img src="pictures/icon-kingograb.png" width="40" alt=""> | [**KingoGrab**](#kingograb) | Bağlantıdan video ve müzik indirir, reklamsız |
+| <img src="pictures/icon-kingoconvert.png" width="40" alt=""> | [**KingoConvert**](#kingoconvert) | Video, müzik ve resimleri başka biçimlere çevirir |
+| <img src="pictures/icon-kingocut.png" width="40" alt=""> | [**KingoCut**](#kingocut) | Video ve ses keser, GIF yapar |
+
+**KingoHub** her yerden **Ctrl+Alt+K** ile açılır; sonra uygulamanın numarasına bas. Listeye kendi programlarını da ekleyebilirsin.
+
+## Kurulum
+
+1. [`KingoHub-Setup.exe` dosyasını indir](https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe) ve aç.
+2. Dosya imzalı olmadığı için Windows uyarabilir. *Ek bilgi*’ye, sonra *Yine de çalıştır*’a bas.
+3. İstediğin uygulamaları işaretle ve *kur* düğmesine bas.
+
+64 bit Windows 11 ya da 2020 ve sonrası Windows 10 ister; KingoDesk, Windows 11 için yapıldı. Yönetici izni de hesap da gerekmez.
+
+KingoGrab, KingoConvert ve KingoCut, ffmpeg gibi ücretsiz yardımcı programlar kullanır. Eksik olan varsa uygulama onu kurmayı önerir.
+
+## Uygulamalar
+
+### KingoDesk
+
+Tamamen harflerle çizilen, hareketli bir masaüstü. Hazır bir dünya seç ya da katmanlarla kendininkini yap: sahneler, akvaryum, kediler evi, saat, yazılar, kendi resimlerin. Çalan şarkıyı, saati ve bilgisayarının ne kadar yoğun olduğunu gösterebilir. İçinde notlar, geri sayımlar ve küçük oyunlar da var.
+
+<img src="pictures/kingodesk.png" width="820" alt="Dört KingoDesk duvar kâğıdı: aydaki kedi, kiraz ağacı, gece yolculuğu ve şato">
+
+### KingoMusic
+
+Bilgisayarındaki müzik dosyaları için bir çalar: WAV, FLAC, MP3, M4A, OGG, Opus ve daha fazlası. Şarkılar arasında boşluk olmaz; *direct* seçeneği sesi hoparlöre dosyanın kendi kalitesinde gönderir. Dosyaların yalnızca okunur, hiç değiştirilmez.
+
+<img src="pictures/kingomusic.png" width="820" alt="İki makarası ve şarkı listesiyle KingoMusic penceresi">
+
+### KingoGrab
+
+Bağlantıyı kopyala, pencereyi aç, Enter’a bas. Boyutu ve biçimi seç; istersen yalnızca sesi ya da videonun bir bölümünü indir. Çalma listeleri ve albümler de olur. Yalnızca kendi yaptığın, kullanımı serbest olan ya da izin aldığın şeyleri indir.
+
+<img src="pictures/kingograb.png" width="820" alt="Big Buck Bunny filminin bağlantısı ve biçimleriyle KingoGrab">
+
+### KingoConvert
+
+Dosyaları üstüne bırak, biçimi seç, bitti. Dosyaları küçültür de; örneğin en çok 10 MB olsun diyebilirsin. Her şey bilgisayarında olur, hiçbir şey internete yüklenmez, asıl dosyaların olduğu gibi kalır.
+
+<img src="pictures/kingoconvert.png" width="820" alt="Dönüştürülecek bir video, ses dosyası ve resimle KingoConvert">
+
+### KingoCut
+
+Videoyu aç, kalacak yeri işaretle, kaydet. Ortasını çıkar, klipleri birleştir, sessiz yerleri bul, telefona göre dik yap ya da GIF’e çevir. Hızlı kesim bir an sürer ve hiçbir şey kaybettirmez. Bu da bilgisayarında olur.
+
+<img src="pictures/kingocut.png" width="820" alt="Bir film ve zaman çizgisiyle KingoCut">
+
+## Sorular
+
+**Güncellemeler nasıl oluyor?** KingoHub açılınca bu sayfaya bakar. Yeni bir şey varsa *güncelle* düğmesi çıkar. Sen basmadan hiçbir şey kurulmaz ve yaptıkların kalır. Bakmasını istemezsen *yönet* bölümünden kapatabilirsin.
+
+**Bir uygulamayı nasıl kaldırırım?** KingoHub’da *yönet* bölümünden ya da Windows Ayarları, Uygulamalar’dan. Ayarların kalsın mı, sen seçersin.
+
+**Ücreti ne kadar?** Ücretsiz. İş yerinde de kullanabilir, dosyayı değiştirmeden tanıdıklarına verebilirsin. Koşulların tamamı ve başkalarının yaptığı parçaların lisansları KingoHub’da: *yönet*, sonra *koşullar ve lisanslar*.
+
+**Kodu burada mı?** Hayır, bu sayfada yalnızca hazır dosya var.
+
+---
+
+Telif hakkı © 2026 Timur Aydın. KingoGrab resmindeki film *Big Buck Bunny*, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
