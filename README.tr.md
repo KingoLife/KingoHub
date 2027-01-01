@@ -1,9 +1,9 @@
 <p align="center"><img src="pictures/icon-kingohub.png" width="112" alt="KingoHub"></p>
 <h1 align="center">KingoHub</h1>
-<p align="center">Windows için altı küçük, ücretsiz uygulama, tek dosyada.<br>İstediklerini seç, hepsini tek yerden aç, tek tuşla güncelle.</p>
+<p align="center">Windows için yedi küçük, ücretsiz uygulama, tek dosyada.<br>İstediklerini seç, hepsini tek yerden aç, tek tuşla güncelle.</p>
 <p align="center"><b><a href="https://github.com/KingoLife/KingoHub/releases/latest/download/KingoHub-Setup.exe">KingoHub’ı indir (Windows)</a></b><br>yaklaşık 59 MB, Türkçe ve İngilizce</p>
 <p align="center"><a href="README.md">English</a></p>
-<p align="center"><img src="pictures/kingohub-tr.png" width="640" alt="Altı uygulamasıyla KingoHub penceresi"></p>
+<p align="center"><img src="pictures/kingohub-tr.png" width="640" alt="Yedi uygulamasıyla KingoHub penceresi"></p>
 
 ## İçinde ne var
 
@@ -12,9 +12,10 @@
 | <img src="pictures/icon-kingodesk.png" width="40" alt=""> | [**KingoDesk**](#kingodesk) | Harflerle çizilen canlı duvar kâğıtları |
 | <img src="pictures/icon-kingomusic.png" width="40" alt=""> | [**KingoMusic**](#kingomusic) | Bilgisayarındaki müzikleri tam kalitede çalar |
 | <img src="pictures/icon-kingograb.png" width="40" alt=""> | [**KingoGrab**](#kingograb) | Bağlantıdan video ve müzik indirir, reklamsız |
-| <img src="pictures/icon-kingoconvert.png" width="40" alt=""> | [**KingoConvert**](#kingoconvert) | Video, müzik ve resimleri başka biçimlere çevirir |
+| <img src="pictures/icon-kingoconvert.png" width="40" alt=""> | [**KingoConvert**](#kingoconvert) | Video, müzik, resim ve belgeleri başka biçimlere çevirir |
 | <img src="pictures/icon-kingocut.png" width="40" alt=""> | [**KingoCut**](#kingocut) | Video ve ses keser, GIF yapar |
 | <img src="pictures/icon-kingobar.png" width="40" alt=""> | [**KingoBar**](#kingobar) | Görev çubuğunda müzik, hava durumu, Claude ve dahası |
+| <img src="pictures/icon-kingotexture.png" width="40" alt=""> | [**KingoTexture**](#kingotexture) | Doku yapar, yanında ücretsiz bir kitaplıkla |
 
 **KingoHub** her yerden **Ctrl+Alt+K** ile açılır; sonra uygulamanın numarasına bas. Listeye kendi programlarını da ekleyebilirsin.
 
@@ -27,6 +28,8 @@
 64 bit Windows 11 ya da 2020 ve sonrası Windows 10 ister; KingoDesk ve KingoBar, Windows 11 için yapıldı. Yönetici izni de hesap da gerekmez.
 
 KingoGrab, KingoConvert ve KingoCut, ffmpeg gibi ücretsiz yardımcı programlar kullanır. Eksik olan varsa uygulama onu kurmayı önerir.
+
+Bir dosyaya sağ tıklayıp onu dönüştürebilir, kesebilir, çalabilir ya da dokuda kullanabilirsin. Windows 11’de bunlar *Daha fazla seçenek göster* altındadır; uygulamalar *Birlikte aç* altında da çıkar. KingoHub’daki tek bir kutuyla kapatılır.
 
 ## Uygulamalar
 
@@ -50,9 +53,9 @@ Bağlantıyı kopyala, pencereyi aç, Enter’a bas. Boyutu ve biçimi seç; ist
 
 ### KingoConvert
 
-Dosyaları üstüne bırak, biçimi seç, bitti. Dosyaları küçültür de; örneğin en çok 10 MB olsun diyebilirsin. Her şey bilgisayarında olur, hiçbir şey internete yüklenmez, asıl dosyaların olduğu gibi kalır.
+Dosyaları üstüne bırak, biçimi seç, bitti: MOV’dan MP4’e, HEIC’ten JPG’ye, DOCX’ten PDF’e, PDF’ten yeniden DOCX’e, Excel’den CSV’ye ve daha birçoğu. Videoları, sesleri ve resimleri küçültür de; örneğin en çok 10 MB olsun diyebilirsin. Her şey bilgisayarında olur, hiçbir şey internete yüklenmez, asıl dosyaların olduğu gibi kalır. Belgelerin çoğu için Microsoft Office ya da ücretsiz LibreOffice gerekir; ikisi de yoksa uygulama LibreOffice’i kurmayı önerir.
 
-<img src="pictures/kingoconvert.png" width="820" alt="Dönüştürülecek bir video, ses dosyası ve resimle KingoConvert">
+<img src="pictures/kingoconvert.png" width="820" alt="Dönüştürülecek bir video, resim ve belgeyle KingoConvert">
 
 ### KingoCut
 
@@ -65,6 +68,12 @@ Videoyu aç, kalacak yeri işaretle, kaydet. Ortasını çıkar, klipleri birle�
 Görev çubuğunun boş yerlerinde küçük canlı parçalar: çalan şarkı, zamanlayıcı, bilgisayarının ne kadar yoğun olduğu, ağ hızı, hava durumu ve Claude Code’un ne yaptığı. İstediğini aç, istediğin yere sürükle, 21 temadan birini seç. Görev çubuğunun kendisi değişmez. Yalnızca hava durumu internete çıkar, o da sen açarsan.
 
 <img src="pictures/kingobar.png" width="820" alt="KingoBar’ın şarkı, Claude, zamanlayıcı ve işlemci parçaları sekiz temada">
+
+### KingoTexture
+
+Oyunlar ve 3B için, ek yeri belli olmadan tekrar eden dokular yapar. Hazır bir desenle, kendi resminle ya da yaklaşık 2900 ücretsiz malzemeden biriyle başla, sonra tek basışla yosun, kar, pas ya da su birikintisi ekle. Gerçek boyutuyla duvarda, yerde, kayada, sandıkta ve daha fazlasında gör; güneşte ya da akşam ışığında. Unity, Unreal, Godot ve diğerlerinin istediği dosyaları kaydeder. Her dokuyu istediğin paletle piksel sanatına çevirebilir; kendi 3B modellerini de (GLB, OBJ, FBX) açar, dokularını modelin üstünde değiştirirsin. İnternetsiz çalışır; yalnızca gerçek malzemeler Poly Haven ve ambientCG’den indirilir. Hepsi CC0: kullanmak serbest, sattığın şeylerde de. Yapanların adları uygulamada yazar.
+
+<img src="pictures/kingotexture.png" width="820" alt="Yosunlu tuğla duvar ve yanında bir insanla KingoTexture">
 
 ## Sorular
 
